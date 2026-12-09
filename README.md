@@ -1,5 +1,8 @@
 # SmartDesk
 
+> [!NOTE]
+> `IT-Support-System` is no longer maintained. This repository will become inactive.
+
 SmartDesk is a role-based IT support ticketing system with a Next.js web app, Fastify services,
 and PostgreSQL. The Fastify gateway is the public API entry point in Docker Compose.
 
